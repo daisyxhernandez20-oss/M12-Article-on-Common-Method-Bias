@@ -1,0 +1,154 @@
+---
+title: "M12 Article on Common Method Bias"
+subtitle: "Summary of Podsakoff, MacKenzie, and Podsakoff (2012)"
+author: "Daisy Hernandez"
+date: today
+format:
+  html:
+    toc: true
+    toc-depth: 3
+    toc-location: left
+    number-sections: true
+    embed-resources: true
+    theme: cosmo
+---
+
+# Article Reference
+
+Podsakoff, Philip M., Scott B. MacKenzie, and Nathan P. Podsakoff (2012), "Sources of Method Bias in Social Science Research and Recommendations on How to Control It." *Annual Review of Psychology*, 63, 539 to 569. <https://doi.org/10.1146/annurev-psych-120710-100452>
+
+**Purpose of the article.** The authors review what is currently known about method bias. They (1) clarify what "method" and "method bias" mean, (2) look at whether method bias affects all measures equally, (3) explain why method bias happens, and (4) evaluate procedural and statistical remedies, ending with practical recommendations for researchers.
+
+::: {.callout-note}
+## One sentence takeaway
+When the predictor and the outcome are measured the same way (same person, same survey, same time, same format), part of the relationship you observe may come from the *measurement method* rather than from the constructs themselves, so the study should be designed to prevent this, and statistical controls should be used as a backup.
+:::
+
+# Key Definitions
+
+| Term | Meaning |
+|:-----|:--------|
+| **Method** | Any systematic feature of the measurement process: who rates (the rater or source), the instrument (item wording, scale format, anchors), and the procedure (context, timing, medium). The authors favor this broad view over a narrow "response format only" view. |
+| **Method variance** | Systematic variance in a measure that comes from the measurement method instead of the construct being measured. |
+| **Method bias** | The distortion that method variance causes in research conclusions, such as biased reliability and validity estimates or biased relationships between constructs. |
+| **Common method variance (CMV)** | Method variance that is *shared* by two measures because they were collected with the same method, which can create a spurious relationship between them. |
+| **Satisficing** | When respondents give "good enough" answers instead of optimal ones because they lack the ability or motivation to answer accurately, or the task is too difficult. |
+
+# Why Method Bias Is a Problem
+
+Method bias causes two main problems:
+
+1. **It biases estimates of measure quality.** Method variance can make items look more reliable and valid than they really are, because items that share a method also share systematic error.
+2. **It biases relationships between constructs.** Shared method variance can *inflate* an observed correlation (making a weak relationship look strong), but it can also *deflate* it. This means it can produce both Type I errors (finding an effect that is not real) and Type II errors (missing an effect that is real).
+
+**How big is the problem?** The authors summarize evidence from multitrait multimethod (MTMM) studies. A well known example is Cote and Buckley (1987), who examined about 70 MTMM studies and found that, on average:
+
+| Variance component | Approximate share of total variance |
+|:-------------------|:-----------------------------------:|
+| Trait (the construct itself) | about 42% |
+| Method | about 26% |
+| Random error | about 32% |
+
+Method variance also differed by field and by type of construct. It tended to be *lower* in marketing and *higher* in fields such as psychology, sociology, and education, and it was especially high for **attitude** measures (roughly 40%). The authors also discuss the debate with researchers such as Spector (2006), who argued that common method variance is overstated. Their response is that method bias is real, but it is not uniform, which leads to the next point.
+
+# Do Method Biases Affect All Measures Equally?
+
+No. The authors stress that method effects vary depending on:
+
+* **The type of construct.** Abstract, subjective, or attitude constructs (for example, job satisfaction or brand attitude) are more vulnerable than concrete, factual ones (for example, age or number of purchases).
+* **The item characteristics.** Ambiguous, complex, or socially sensitive items create more room for bias.
+* **The respondent and context.** Some people and situations produce more response styles than others.
+
+Because the effect is not equal across measures, method bias can push correlations up for some relationships and down for others. So it cannot be fixed by simply "subtracting a constant" from every correlation.
+
+# Sources of Method Bias
+
+## The classic categories
+
+The article builds on the earlier list from Podsakoff et al. (2003). These are the main sources to remember:
+
+| Category | Examples |
+|:---------|:---------|
+| **Common rater effects** (same person rates predictor and outcome) | Consistency motif (wanting to look consistent), implicit theories and illusory correlations, social desirability, leniency, acquiescence (yea saying or nay saying), positive or negative affectivity, transient mood |
+| **Item characteristic effects** | Item social desirability, demand characteristics, ambiguous items, common scale formats and anchors, positively and negatively worded items |
+| **Item context effects** | Priming, item embeddedness, context induced mood, scale length, grouping or intermixing of items from different constructs |
+| **Measurement context effects** | Predictor and criterion measured at the same time, in the same location, or with the same medium (for example, the same online survey) |
+
+## Why the biases happen: ability, motivation, and task difficulty
+
+A key contribution of the 2012 article is explaining the *process* behind method bias. Drawing on survey response theory (for example, Krosnick's work on satisficing), the authors argue that respondents answer accurately only when they have the **ability**, the **motivation**, and a **manageable task**. When any of these is missing, respondents satisfice and rely on shortcuts or cues, which is where method bias enters.
+
+| Driver | Factors that increase method bias |
+|:-------|:----------------------------------|
+| **Low ability to respond accurately** | Low verbal ability or education, little experience thinking about the topic, complex or abstract questions, information that is hard to recall |
+| **Low motivation to respond accurately** | Low personal relevance of the topic, low self efficacy, low need for cognition, fatigue or boredom from long surveys, feeling forced to participate, concern about being evaluated (social desirability), agreeable tendencies that lead to acquiescence |
+| **High task difficulty** | Ambiguous, double barreled, or complex items; confusing scale formats; abstract constructs |
+
+When people cannot or will not answer carefully, they lean on cues such as their mood, what they answered earlier (consistency), the scale format, or what they think the researcher wants. Those cues are shared across items, which creates common method variance.
+
+# Procedural Remedies (Prevent It Through Study Design)
+
+The authors recommend starting with **procedural remedies**, because it is better to prevent the bias than to try to remove it statistically afterward.
+
+| Remedy | What it does | Trade off or limitation |
+|:-------|:-------------|:------------------------|
+| **Obtain predictor and criterion from different sources** (for example, employee self report for the predictor, supervisor rating for the outcome) | Removes common rater effects | Not always possible; sources may see different things; harder to match data |
+| **Temporal separation** (time lag between measures) | Reduces the use of earlier answers and short term memory | Attrition between waves; real changes can happen during the lag |
+| **Proximal separation** (place items far apart in the survey) | Reduces priming and consistency effects | Longer survey; limited effect if items are still obviously related |
+| **Psychological separation** (a cover story or framing that makes the measures seem unrelated) | Reduces the consistency motif and implicit theories | Must be done ethically and believably |
+| **Methodological separation** (different response formats, anchors, or media for predictor and criterion) | Reduces shared scale format and anchor effects | Formats must still be valid for each construct |
+| **Protect anonymity and reduce evaluation apprehension** (say there are no right or wrong answers) | Reduces social desirability, leniency, and acquiescence | Anonymity can make it harder to link data from different sources |
+| **Improve item wording** (simple, specific, concrete language; avoid double barreled and vague items) | Lowers task difficulty and ambiguity | Requires pretesting |
+| **Increase motivation** (explain why the study matters, make it relevant, keep it short) | Reduces satisficing | Limited control over respondent interest |
+| **Balance item wording and counterbalance order** | Reduces acquiescence and order effects | Reversed items can confuse respondents and create their own method factor |
+
+# Statistical Remedies (Control It After Data Collection)
+
+When procedural remedies are not enough, the authors review statistical approaches. Their general message is that some popular techniques are weak, and **latent variable approaches are usually better**.
+
+## Techniques the authors criticize
+
+* **Harman's single factor test.** All items go into one factor analysis; if one factor does not explain most of the variance, method bias is assumed to be small. The authors argue this test is **insensitive** and does not actually control for anything. It should not be relied on.
+* **Partial correlation approaches.** These partial out a proxy before testing the relationship:
+  * a measured source of bias (such as a social desirability or negative affectivity scale),
+  * a general factor score, or
+  * a **marker variable** (Lindell and Whitney, 2001), which is a variable that should be theoretically unrelated to the constructs, with its smallest correlation used as an estimate of CMV.
+  
+  Limitations: they assume method effects are equal across all measures (which the article shows is not true), they do not separate method from measurement error, and results depend heavily on choosing a good marker.
+
+## Latent variable techniques
+
+| Technique | How it works | Notes |
+|:----------|:-------------|:------|
+| **Directly measured latent method factor** | Measure the suspected source (for example, social desirability) and let its items load on the substantive items as a method factor in a structural equation model | Strong option when the source of bias is known and measurable |
+| **Unmeasured latent method construct (ULMC)** | Every item loads on its own construct *and* on one common method factor | Useful when the source is unknown, but the method factor may absorb true trait variance and can have identification problems |
+| **Multiple method factors** | Model several specific method factors (for example, one for rater and one for scale format) | More precise, requires a richer design |
+| **CFA marker technique** (Williams, Hartman, and Cavazotte, 2010) | Uses a marker variable inside a confirmatory factor analysis model and tests a sequence of models | Improves on the simple marker approach by allowing unequal method effects |
+| **MTMM based models** (correlated uniqueness, direct product) | Use designs where each trait is measured with several methods | Requires multiple methods per trait |
+| **Instrumental variable technique** | Uses instruments that affect the predictor but not the outcome's method variance to get an unbiased estimate of the effect | Borrowed from econometrics; valid instruments can be hard to find |
+
+# Recommendations
+
+The authors conclude with a practical decision approach:
+
+1. **Think about method bias at the design stage.** Ask what could make respondents less able or less motivated to answer accurately, and design around it.
+2. **Use different sources whenever possible.** If the predictor and the criterion can come from different raters or from archival or behavioral data, do that first.
+3. **If one source is unavoidable, add separation.** Use temporal, proximal, psychological, and methodological separation, protect anonymity, and improve items.
+4. **Measure likely sources of bias** (for example, social desirability or a marker variable) so they can be modeled later.
+5. **Prefer latent variable controls** over Harman's test or simple partial correlations, and choose the technique that fits the design.
+6. **Combine remedies.** No single remedy is perfect, so a mix of procedural and statistical remedies gives the strongest protection.
+7. **Report what was done** so readers can judge how well method bias was handled.
+
+# Notes for Future Reference
+
+* **Biggest red flag:** one person answering both the predictor and the outcome in one survey at one time, especially for attitude constructs.
+* **Do not** treat Harman's single factor test as evidence that method bias is absent.
+* **Design first, statistics second.** Statistical controls are a backup, not a substitute for good design.
+* **Application to my survey work (IBM 6500):** When I write customer surveys, I should keep items short and concrete, separate the predictor and outcome sections, use different scale formats where it makes sense, assure anonymity, include a marker item, and link survey answers to behavioral data (such as actual purchases) instead of relying only on self reported outcomes.
+
+# Appendix
+
+* **GitHub Repo:** <https://github.com/daisyxhernandez20-oss/M12-Article-on-Common-Method-Bias>
+* **GitHub Pages:** <https://daisyxhernandez20-oss.github.io/M12-Article-on-Common-Method-Bias/>
+
+

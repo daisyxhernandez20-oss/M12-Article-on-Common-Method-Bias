@@ -1,0 +1,22 @@
+---
+title: "M12 Article on Common Method Bias"
+author: "Daisy Hernandez"
+date: today
+format:
+  html:
+    theme: cosmo
+    embed-resources: true
+---
+
+## Article Reading and Summary Assignment
+
+Summary of Podsakoff, MacKenzie, and Podsakoff (2012), "Sources of Method Bias in Social Science Research and Recommendations on How to Control It." *Annual Review of Psychology*, 63, 539 to 569.
+
+## Report
+
+* [View the full report](M12-Article-on-Common-Method-Bias.html)
+
+## Links
+
+* **GitHub Repo:** <https://github.com/daisyxhernandez20-oss/M12-Article-on-Common-Method-Bias>
+* **GitHub Pages:** <https://daisyxhernandez20-oss.github.io/M12-Article-on-Common-Method-Bias/>
